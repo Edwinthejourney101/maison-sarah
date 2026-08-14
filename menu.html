@@ -14,49 +14,87 @@
   </head>
   <body>
     <header>
-      <p class="brand">Maison Sarah</p>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="menu.html">Menu</a></li>
-          <li><a href="order.html">Order</a></li>
-        </ul>
-      </nav>
+      <div class="container header-bar">
+        <p class="brand">Maison Sarah</p>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="order.html">Order</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
     <main>
-      <h1>Our Bakery Menu</h1>
-      <p class="tagline">
-        Freshly crafted every morning with traditional French techniques.
-      </p>
+      <div class="container">
+        <h1>Our Bakery Menu</h1>
+        <p class="tagline">
+          Freshly crafted every morning with traditional French techniques.
+        </p>
 
-      <section>
-        <h2>Fresh Bread</h2>
-        <ul>
-          <li>Traditional Baguette — <span class="price">€1.40</span></li>
-          <li>Country Sourdough Loaf — <span class="price">€4.50</span></li>
-        </ul>
-      </section>
+        <section>
+          <h2>Weekend Specials</h2>
+          <div class="card-row">
+            <article class="card">
+              <img
+                src="images/special-1.jpg"
+                alt="A golden, flaky almond croissant topped with sliced toasted almonds and dusted with powdered sugar."
+              />
+              <h3>Almond Croissant</h3>
+              <p class="price">€3.50</p>
+            </article>
 
-      <section>
-        <h2>Pastries</h2>
-        <ul>
-          <li>Butter Croissant — <span class="price">€1.80</span></li>
-          <li>Pain au Chocolat — <span class="price">€2.10</span></li>
-        </ul>
-      </section>
+            <article class="card">
+              <img
+                src="images/special-2.jpg"
+                alt="A fresh strawberry tart with glistening glazed berries and vanilla pastry cream in a crisp shell."
+              />
+              <h3>Strawberry Tart</h3>
+              <p class="price">€4.80</p>
+            </article>
 
-      <section>
-        <h2>Beverages</h2>
-        <ul>
-          <li>Espresso — <span class="price">€2.00</span></li>
-          <li>Cafe au Lait — <span class="price">€3.20</span></li>
-        </ul>
-      </section>
+            <article class="card">
+              <img
+                src="images/special-3.jpg"
+                alt="A round rustic sourdough bread loaf infused with Kalamata olives and fresh rosemary."
+              />
+              <h3>Olive Rosemary Loaf</h3>
+              <p class="price">€5.20</p>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <h2>Fresh Bread</h2>
+          <ul>
+            <li>Traditional Baguette — <span class="price">€1.40</span></li>
+            <li>Country Sourdough Loaf — <span class="price">€4.50</span></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Pastries</h2>
+          <ul>
+            <li>Butter Croissant — <span class="price">€1.80</span></li>
+            <li>Pain au Chocolat — <span class="price">€2.10</span></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Beverages</h2>
+          <ul>
+            <li>Espresso — <span class="price">€2.00</span></li>
+            <li>Cafe au Lait — <span class="price">€3.20</span></li>
+          </ul>
+        </section>
+      </div>
     </main>
 
     <footer>
-      <p>&copy; 2026 Maison Sarah. All rights reserved.</p>
+      <div class="container">
+        <p>&copy; 2026 Maison Sarah. All rights reserved.</p>
+      </div>
     </footer>
   </body>
 </html>
