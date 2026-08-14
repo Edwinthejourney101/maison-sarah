@@ -1,5 +1,13 @@
-/* Body base palette */
+/* Root rem scale base (1rem = 10px) */
+html {
+  font-size: 62.5%;
+}
+
+/* Body typography & base palette */
 body {
+  font-family: "Lato", sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.6;
   background-color: #fbf8f5;
   color: #2b2520;
 }
@@ -9,27 +17,45 @@ header,
 footer {
   background-color: #2c1d11;
   color: #f7f3ee;
+  text-align: center;
 }
 
-/* Grouped heading colors */
+/* Footer text size */
+footer {
+  font-size: 1.4rem;
+}
+
+/* Grouped headings font & color */
 h1,
 h2 {
+  font-family: "Playfair Display", serif;
   color: #6b2d0d;
 }
 
-/* Navigation links via descendant selector */
+h1 {
+  font-size: 3.6rem;
+  letter-spacing: 0.05rem;
+}
+
+h2 {
+  font-size: 2.4rem;
+}
+
+/* Navigation links */
 nav a {
   color: #e8d5c4;
   text-decoration: none;
 }
 
-/* Brand styling in header */
+/* Brand display voice */
 .brand {
-  font-weight: bold;
+  font-family: "Playfair Display", serif;
+  font-size: 2.4rem;
+  font-weight: 700;
   color: #f7f3ee;
 }
 
-/* Tagline styling on menu page */
+/* Tagline */
 .tagline {
   font-style: italic;
   color: #55483d;
