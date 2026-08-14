@@ -1,0 +1,138 @@
+/* Universal Box Sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Root rem scale base (1rem = 10px) */
+html {
+  font-size: 62.5%;
+}
+
+/* Body reset & typography */
+body {
+  margin: 0;
+  font-family: "Lato", sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.6;
+  background-color: #fbf8f5;
+  color: #2b2520;
+}
+
+/* Centered Container */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.6rem;
+}
+
+/* Header & Navigation Bar */
+header {
+  background-color: #2c1d11;
+  color: #f7f3ee;
+}
+
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.6rem 0;
+}
+
+.brand {
+  font-family: "Playfair Display", serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #f7f3ee;
+  margin: 0;
+}
+
+nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #e8d5c4;
+  text-decoration: none;
+}
+
+/* Main & Hero Image */
+main {
+  padding: 3.2rem 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Footer */
+footer {
+  background-color: #2c1d11;
+  color: #f7f3ee;
+  text-align: center;
+  font-size: 1.4rem;
+  padding: 2.4rem 0;
+}
+
+/* Headings */
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+  color: #6b2d0d;
+}
+
+h1 {
+  font-size: 3.6rem;
+  letter-spacing: 0.05rem;
+}
+
+h2 {
+  font-size: 2.4rem;
+}
+
+h3 {
+  font-size: 2rem;
+  margin: 1.2rem 0 0.6rem;
+}
+
+.tagline {
+  font-style: italic;
+  color: #55483d;
+}
+
+.price {
+  color: #8b3a0f;
+  font-weight: bold;
+}
+
+/* Weekend Specials Card Row */
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 1.6rem;
+}
+
+.card {
+  flex: 1 1 250px;
+  background-color: #ffffff;
+  border: 1px solid #eaded3;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 1.6rem;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+}
