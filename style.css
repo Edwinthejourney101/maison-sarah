@@ -1,0 +1,42 @@
+/* Body base palette */
+body {
+  background-color: #fbf8f5;
+  color: #2b2520;
+}
+
+/* Grouped dark header and footer */
+header,
+footer {
+  background-color: #2c1d11;
+  color: #f7f3ee;
+}
+
+/* Grouped heading colors */
+h1,
+h2 {
+  color: #6b2d0d;
+}
+
+/* Navigation links via descendant selector */
+nav a {
+  color: #e8d5c4;
+  text-decoration: none;
+}
+
+/* Brand styling in header */
+.brand {
+  font-weight: bold;
+  color: #f7f3ee;
+}
+
+/* Tagline styling on menu page */
+.tagline {
+  font-style: italic;
+  color: #55483d;
+}
+
+/* Price styling */
+.price {
+  color: #8b3a0f;
+  font-weight: bold;
+}
