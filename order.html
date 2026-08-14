@@ -10,7 +10,7 @@
       href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
@@ -18,7 +18,7 @@
         <p class="brand">Maison Sarah</p>
         <nav>
           <ul>
-            <li><a href="index.html">Home</a></li>
+            <li><a href="2index.html">Home</a></li>
             <li><a href="menu.html">Menu</a></li>
             <li><a href="order.html">Order</a></li>
           </ul>
@@ -28,12 +28,109 @@
 
     <main>
       <div class="container">
-        <h1>Pre-Order Online</h1>
+        <h1>Pre-Order for the Weekend</h1>
         <p>
-          Our online pre-ordering system is coming soon! In the meantime, please
-          visit our bakery in person or call ahead to reserve your morning
-          pastries.
+          Reserve your freshly baked bread and pastries for weekend pickup to
+          ensure you get your favorites before they sell out.
         </p>
+
+        <form action="#" method="get">
+          <!-- Fieldset 1: Contact Info -->
+          <fieldset>
+            <legend>Who is picking up</legend>
+
+            <label for="fullname">Full Name</label>
+            <input
+              type="text"
+              id="fullname"
+              name="fullname"
+              class="field"
+              placeholder="e.g. Marie Dupont"
+              required
+            />
+
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="field"
+              placeholder="e.g. marie@example.com"
+              required
+            />
+          </fieldset>
+
+          <!-- Fieldset 2: Pickup Day & Time -->
+          <fieldset>
+            <legend>Pickup Day</legend>
+
+            <p><strong>Select Day:</strong></p>
+            <label class="choice">
+              <input type="radio" name="pickup_day" value="saturday" checked />
+              Saturday (07:30 – 17:00)
+            </label>
+            <label class="choice">
+              <input type="radio" name="pickup_day" value="sunday" />
+              Sunday (08:00 – 14:00)
+            </label>
+
+            <label for="pickup-time">Pickup Time Slot</label>
+            <select id="pickup-time" name="pickup_time" class="field">
+              <option value="08:00-09:00">08:00 – 09:00</option>
+              <option value="09:00-10:00">09:00 – 10:00</option>
+              <option value="10:00-11:00">10:00 – 11:00</option>
+              <option value="11:00-12:00">11:00 – 12:00</option>
+              <option value="12:00-13:00">12:00 – 13:00</option>
+              <option value="13:00-14:00">13:00 – 14:00</option>
+            </select>
+          </fieldset>
+
+          <!-- Fieldset 3: Order Items & Notes -->
+          <fieldset>
+            <legend>Your order</legend>
+
+            <p><strong>Select Products:</strong></p>
+            <label class="choice">
+              <input type="checkbox" name="items" value="baguette" />
+              Traditional Baguette (€1.40)
+            </label>
+            <label class="choice">
+              <input type="checkbox" name="items" value="sourdough" />
+              Country Sourdough Loaf (€4.50)
+            </label>
+            <label class="choice">
+              <input type="checkbox" name="items" value="croissant" />
+              Butter Croissant (€1.80)
+            </label>
+            <label class="choice">
+              <input type="checkbox" name="items" value="pain-au-chocolat" />
+              Pain au Chocolat (€2.10)
+            </label>
+            <label class="choice">
+              <input type="checkbox" name="items" value="almond-croissant" />
+              Almond Croissant (€3.50)
+            </label>
+            <label class="choice">
+              <input type="checkbox" name="items" value="strawberry-tart" />
+              Strawberry Tart (€4.80)
+            </label>
+            <label class="choice">
+              <input type="checkbox" name="items" value="olive-loaf" />
+              Olive Rosemary Loaf (€5.20)
+            </label>
+
+            <label for="notes">Order Notes / Special Requests</label>
+            <textarea
+              id="notes"
+              name="notes"
+              class="field"
+              rows="4"
+              placeholder="e.g. Sliced sourdough, allergen warnings, or early arrival notes..."
+            ></textarea>
+
+            <button type="submit" class="submit-btn">Submit Pre-Order</button>
+          </fieldset>
+        </form>
       </div>
     </main>
 
